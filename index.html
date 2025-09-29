@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+
+  <style>
+    .top-bar {
+      background-color: #702d2c;
+      color: #fff;
+      padding: 10px 20px;
+      font-weight: bold;
+    }
+    .top-bar i {
+      margin-right: 5px;
+    }
+
+    .navbar-custom {
+      background-color: #fbbf10;
+      border: none;
+      margin-bottom: 0;
+    }
+    .navbar-custom .navbar-nav > li > a {
+      color: #702d2c;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 30px 25px;
+    }
+    .navbar-custom .navbar-nav > li > a:hover {
+      color: #000;
+    }
+    .navbar-custom .navbar-header img {
+      height: 80px;
+      margin-top: -20px;
+    }
+    .franchise-btn {
+      background-color: #702d2c;
+      color: white !important;
+      font-weight: bold;
+      margin-top: 20px;
+      padding: 10px 20px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .history-section {
+	background-image: url("https://nellaikarupatticoffee.com/public/assets/images/frame.png");
+      padding: 50px 20px;
+    }
+    .history-title {
+      font-family: Sofia;
+      font-size: 24px;
+      color: #5e1f1a;
+    }
+    .main-heading {
+      font-weight: bold;
+      font-size: 38px;
+      color: #5e1f1a;
+	  font-family:Poppins;
+    }
+    .history-content {
+      color: #5e1f1a;
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 2;
+	  font-family:Poppins;
+	  
+    }
+    .read-btn {
+      background-color: #5e1f1a;
+      color: #fff;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .image-container {
+      position: relative;
+      display: inline-block;
+    }
+    .image-caption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .franchise-section {
+	  background-image:url("https://nellaikarupatticoffee.com/public/assets/images/brown.png");
+      color: white;
+      text-align: center;
+      padding: 50px 0;
+    }
+    .franchise-section .box {
+      background: white;
+      border-radius: 10px;
+      padding: 10px;
+      color: #000;
+      margin: 20px auto;
+      max-width: 300px;
+    }
+    .highlight {
+      font-weight: bold;
+      color: white;
+    }
+	 .history-next{
+	 background-image: url("https://nellaikarupatticoffee.com/public/assets/images/frame.png");
+      padding: 50px 20px;
+    }
+	 .history-title next {
+      font-family:Sofia;
+      font-size: 24px;
+
+    }
+    .main-heading next {
+      font-weight: bold;
+      font-size: 56px;
+      color: #001D08;
+	  font-family: Poppins;
+    }
+    .history-content_next {
+      color: #5e1f1a;
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 2.5;
+	  font-family: Poppins;	  
+    }
+	.a1 {
+	padding-left:0px;
+	padding-right:0px;
+	}
+	.product {
+	background-image:url("https://nellaikarupatticoffee.com/public/assets/images/brown.png");
+	padding:30px 40px;
+	}
+	.product_next {
+	   font-family:Sofia;
+       font-size: 24px;
+	   color:white;
+	}
+	.video {
+	  background-image: url("https://nellaikarupatticoffee.com/public/assets/images/frame.png");
+	  padding:20px;
+	}
+	 .video-card {
+      background-color: #fff;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px ;
+    }
+    .video-card-next iframe {
+      width: 100%;
+      height: 200px;
+    }
+
+	.footer {
+	   background-image:url("https://nellaikarupatticoffee.com/public/assets/images/brown.png");
+	   padding:50px ;
+	   color:white;
+	   font-family:Poppins, sans-serif;
+
+	}
+	.footer h4 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .footer p, .footer a {
+      color: #fff;
+      font-size: 20px;
+      line-height: 1.8;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .fa {
+      font-size: 16px;
+    }
+	
+	.space2
+	{
+	padding-left:0px;
+	padding-right:0px;
+	}
+
+  </style>
+</head>
+
+<body>
+
+
+  <div class="top-bar text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6"><i class="glyphicon glyphicon-map-marker"></i> TAMILNADU / KARNATAKA / PONDICHERRY / KERALA  <i class="glyphicon glyphicon-earphone"></i> +91-63741 14632</div>
+        <div class="col-sm-6"><i class="glyphicon glyphicon-map-marker"></i> ANDHRA / TELANGANA  <i class="glyphicon glyphicon-earphone"></i> +91-90802 57459</div>
+      </div>
+    </div>
+  </div>
+
+
+  <nav class="navbar navbar-custom ">
+    <div class="container">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="#">
+          <img src="images\Nkc Logo.png" alt="Nkc Logo"> 
+        </a>
+      </div>
+      <ul class="nav navbar-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="nellai karupatti about page.html">About Us</a></li>
+        <li><a href="nellai karupatti product page.html">Products</a></li>
+        <li><a href="#">Organic Store</a></li>
+        <li><a href="#">Franchise</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li><a class="franchise-btn" href="#">Franchise Enquiry</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <div class="container-fluid a1">
+    <img src="images\Screenshot 2025-06-06 170551.png" alt="Banner" class="img-responsive" style="width: 100%">
+  </div>
+
+  
+  <div class="container-fluid history-section">
+  <div class="container">
+    <div class="row">
+    
+      <div class=" col-sm-6">
+        <div class="history-title">History of</div>
+        <div class="main-heading">Nellai Karupatti Coffee</div><br>
+        <p class="history-content">
+          "Rooted in India's rich cultural heritage, our story begins with a traditional recipe passed down through generations.
+          Our grandmother's lovingly brewed karupatti coffee, made with freshly prepared palm jaggery, is a cherished memory for many.
+          We're reviving this timeless classic, Nellai Karupatti Coffee, to bring you a taste of authentic India."
+        </p>
+        <button class="btn read-btn">Read More</button>
+      </div>
+
+    
+      <div class=" col-sm-6">
+        <div class="image-container">
+          <img src="images\422X281_3.jpg" class="img-responsive" alt="Sharja">
+          <div class="image-caption">SHARJA</div>
+        </div>
+      </div>
+    </div>
+	</div>
+  </div>
+
+
+  <div class="franchise-section">
+    <div class="container">
+      <h1>Be your <span class="highlight">'OWN BOSS'</span> at an</h1>
+      <h1><span class="highlight">'AFFORDABLE INVESTMENT'</span></h1>
+      <p><em>INVEST IN ' YOUR FUTURE ' WITH ' OUR FRANCHISE'</em></p>
+
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="box">
+            <span class="glyphicon glyphicon-earphone phone-icon"></span><br>
+            <strong>+91-63741 14632</strong><br>
+            TamilNadu / Karnataka / Pondicherry / Kerala
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="box">
+            <span class="glyphicon glyphicon-earphone phone-icon"></span><br>
+            <strong>+91-90802 57459</strong><br>
+            Andhra / Telangana
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+    <div class="container-fluid history-next ">
+	<div class="container">
+    <div class="row">
+    
+		  <div class=" col-sm-6">
+			<div class="history-title next">About Nellai Karupatti Coffee</div>
+			<div class="main-heading next">To ‘Serve Healthy’ is our priority and ‘Your Satisfaction’ is our aim.</div>
+			<p class="history-content_next">
+			NELLAI KARUPATTI COFFEE is an authentic coffee outlet. We are known for our signature Karupatti coffee and other Karupatti infused snacks,
+			which are both traditional and tasty. To "Serve Healthy" is our priority and "Your Satisfaction" is our aim. We are committed to bring back
+			"OUR VISION" of serving healthy, organic food and re-introducing the traditional food system in this dawn of modern era, with our authentic 
+			food infused with innovation.
+			</p>
+		  </div>
+		  
+			<div class=" col-sm-6">
+			<div class="image-container">
+			  <img src="images\tamil.png" class="img-responsive" alt="tamil">
+			</div>
+		  </div>
+	</div>
+	</div>
+	</div>
+	
+	
+	<div class="container-fluid product">
+	<div class="row">
+	
+			<div class="col-sm-4">
+				<div class="product_next">Our Diverse menu</div>
+					<img src="images\product1.png" alt="product1" class="img-responsive">
+			</div>
+			
+			<div class="col-sm-4">
+				<img src="images\menu2.png" alt="menu2" class="img-responsive">
+			</div>
+			
+			<div class="col-sm-4">
+				<img src="images\menu3.png" alt="menu3" class="img-responsive">
+			</div>
+	</div>
+	</div>
+	
+	
+	<div class="container-fluid video">
+	<div class="row">
+	
+		<div class="col-sm-4">
+			<div class="video-card">
+				<div class="video-card-next">
+					<iframe width="498" height="200" src="https://www.youtube.com/embed/N9QzeByJlIE" title="Owner என்ன சொல்றாங்க? தொழில் ரகசியத்த உடைச்சு சொல்றாங்க🔥| நெல்லை கருப்பட்டி காபி | Franchise" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+			</div>
+		</div>
+		
+		<div class="col-sm-4">
+			<div class="video-card">
+				<div class="video-card-next">
+					<iframe width="498" height="200" src="https://www.youtube.com/embed/8Zf6m6n0E80" title="Nellai Karupatti Coffee Factory Visit🔥| Karupatti Coffee கடைல Supermarket&#39;ட🤯" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+			</div>
+		</div>
+		
+		
+		<div class="col-sm-4">
+			<div class="video-card">
+				<div class="video-card-next">
+					<iframe width="853" height="480" src="https://www.youtube.com/embed/reyjcIHEEto" title="&quot;எங்க திரும்புனாலும் கருப்பட்டி காபி கடை!&quot; ஒரு சாம்ராஜ்யத்தையே உருவாக்கிய 2 இளைஞர்கள் பேட்டி" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+			</div>
+		</div>
+	</div>
+	</div>
+	
+	<div class="container-fluid space2">
+		<div class="footer">
+			<div class="row">
+				<div class="col-sm-4">
+					<h3>About Us</h3><br>
+						<p>NELLAI KARUPATTI COFFEE is an authentic coffee outlet. 
+						We are known for our signature Karupatti coffee and other Karupatti
+						infused snacks, which are both traditional and tasty.</p>
+				</div>
+		
+		
+				<div class="col-sm-4">
+					<h4>Quick Links</h4>
+						<a href="#">Home</a><br>
+						<a href="#">About us</a><br>
+						<a href="#">Products</a><br>
+						<a href="#">Organic Store Products</a><br>
+						<a href="#">Franchise</a><br>
+						<a href="#">Contact Us</a><br>
+				</div>
+
+
+				<div class="col-sm-4">
+					<h4>Contact Us</h4>
+						+91 63741 14632 - TamilNadu / Karnataka / Pondicherry / Kerala<br><br>
+						+91 90802 57459 - Andhra / Telangana<br><br>
+						franchise@nkcfoods.com<br><br>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>
